@@ -4,7 +4,7 @@
 
 ### 
 
-Esta aplicación que se encuentra en este espacio, tiene un uso de reservación diseñada para gestionar las reservas de una cadena de hoteles. La aplicación permite a los usuarios buscar disponibilidad, hacer reservas y administrar sus reservas. Además, proporciona a los administradores herramientas para gestionar habitaciones, tarifas y promociones.
+Esta aplicación que se encuentra en este espacio, tiene un uso de reservación diseñada para gestionar las reservas de una cadena de hoteles. La aplicación permite a los usuarios buscar disponibilidad, hacer reservas y administrar sus reservas. Además, proporciona herramientas para gestionar habitaciones, tarifas y promociones.
 
 ***
 
